@@ -7,6 +7,30 @@ required for professional database certifications.
 
 ------------------------------------------------------------------------
 
+## 🎖️ Certification
+
+> This learning path is backed by a recognized academic certification.
+
+|                     |                                                              |
+| ------------------- | ------------------------------------------------------------ |
+| **Institution**     | CUCEI – Universidad de Guadalajara                           |
+| **Degree**          | Ingeniería en Computación (Computer Engineering)             |
+| **Holder**          | Cesar Gonzalez Anaya                                         |
+
+<p align="center">
+  <img
+    src="assets/certificates/CUCEI-Ingenieria-en-Computacion.jpg"
+    alt="CUCEI – Ingeniería en Computación"
+    width="600"
+    style="border-radius: 12px; box-shadow: 0 10px 30px rgba(0,0,0,0.25);"
+  />
+</p>
+
+> **Note:** The SQL certifications obtained through these sessions
+> complement the academic background shown above.
+
+------------------------------------------------------------------------
+
 ## 🚀 Learning Roadmap (Sessions)
 
 The course is organized into modular, independent sessions. You can
@@ -121,4 +145,4 @@ Feel free to reach out or contribute:
 -   **LinkedIn:** Cesar Gonzalez
 -   **GitHub:** ICaesarI
 -   **Email:** cesar.gonzalez.anayadev@gmail.com
-# Oracle-Ceritificado
+
