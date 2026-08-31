@@ -22,8 +22,10 @@ required for professional database certifications.
     src="assets/certificates/CUCEI-Ingenieria-en-Computacion.jpg"
     alt="CUCEI – Ingeniería en Computación"
     width="600"
-    style="border-radius: 12px; box-shadow: 0 10px 30px rgba(0,0,0,0.25);"
+    loading="lazy"
   />
+  <br/>
+  <sub><b>Cesar Gonzalez Anaya</b> — Ingeniería en Computación · CUCEI, UdG</sub>
 </p>
 
 > **Note:** The SQL certifications obtained through these sessions
